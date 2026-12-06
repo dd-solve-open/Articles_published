@@ -9,7 +9,7 @@ ___
 
 ### OpenCommHand™
 
-- [00 - The company behind]() - 29.11.2026
+- [00 - The company behind](https://github.com/dd-solve-open/Articles_published/blob/main/OpenCommHand/Article-Zero-OpenCommHand.pdf) - 29.11.2026
 - [01 - The requirements]()
 
 
