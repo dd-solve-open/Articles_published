@@ -10,7 +10,7 @@ ___
 ### OpenCommHand™
 
 - [00 - The company behind](https://github.com/dd-solve-open/Articles_published/blob/main/OpenCommHand/Article-Zero-OpenCommHand.pdf) - 29.11.2026
-- [01 - The requirements]()
+- [01 - The requirements](https://github.com/dd-solve-open/Articles_published/blob/main/OpenCommHand/Article-One-OpenCommHand.pdf) - 08.12.2026
 
 
 ### RF 
