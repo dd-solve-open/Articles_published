@@ -16,6 +16,7 @@ ___
 ### RF 
 
 - [Differential Pair Model for LTSpice](https://github.com/dd-solve/Differential-Pair-Transmission-line-model) - 02.06.2026
+- [Differential Pair Model Article](https://github.com/dd-solve/Differential_TLine_Model.pdf) - 06.01.2027
 ___
 
 ## Disclaimer
